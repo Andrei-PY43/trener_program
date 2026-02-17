@@ -1,0 +1,15 @@
+# Временные файлы Python
+__pycache__/
+*.py[cod]
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+
+# Файлы настроек IDE (VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Логи и временные файлы
+*.log
